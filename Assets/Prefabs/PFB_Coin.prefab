@@ -157,7 +157,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e75651e6dabdb214fa9a4a421ee3f3f3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemCollactableBase
-  compareTag: Player
+  compareTag: CoinCollector
   particleSystem: {fileID: 0}
   timeToHide: 0
   graphicItem: {fileID: 2418596506384052423}
